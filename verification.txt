@@ -1,0 +1,31 @@
+RozKhata v6 | Express boilerplate edition
+App
+Tests:       11 passed, 11 total
+Application bundle generation complete. [5.673 seconds] - 2026-12-23T13:18:14.692Z
+Web-Admin
+Tests:       10 passed, 10 total
+Application bundle generation complete. [5.514 seconds] - 2026-12-23T13:18:14.579Z
+[info] Sync finished in 0.228s
+Node 24, isolated MongoDB 7.0.14, local OCR, mocked SMTP
+PASS: approved accounts only, rates, partial payment, carry-forward, invoices, isolation, duplicate and invalid entries. Due INR 161.
+ℹ pass 6
+ℹ fail 0
+PASS API separation, CORS, headers, authentication and JSON limits
+PASS referral, self-referral, first purchase, expiry, flat and percent, forged amount, duplicate use
+PASS pricing updates, access checks, stale prices, history
+PASS roles, claims, attribution, customer linking, currencies, permissions, cycles, grace, lock, renewal
+PASS JWT rotation, replay, revocation, admin list and permissions
+PASS email link, single-use confirmation, password change and reset using mock mail
+PASS authenticated vendor socket receives only a change signal
+PASS milk advance schedule, extras policy, pauses, notices, concurrent delivery, edits
+PASS press advance schedule, extras policy, pauses, notices, concurrent delivery, edits
+PASS water advance schedule, extras policy, pauses, notices, concurrent delivery, edits
+PASS tea opt-in, acceptance, paid, credit and replay
+PASS real OCR, stored screenshot, admin-only proof access, bank match and idempotent activation, sales onboarding and water catalogue
+PASS duplicate screenshot protection, OCR mismatch review, Sunday publication price and credit before screenshot
+PASS production JWT-only protected endpoints, CORS, headers, field restrictions, revoked staff sessions and subscription lock
+PASS timestamped webhook, body integrity, duplicate bank credit handling, audit metadata and secret exclusion
+PASS development API docs, JWT login and both profile path variants
+PASS: approved accounts only, rates, partial payment, carry-forward, invoices, isolation, duplicate and invalid entries. Due INR 161.
+PASS production startup and shutdown, health, dev docs disabled, standalone DB setup and ledger
+Docker, PM2, real devices, live payment feeds, live email, Nginx and independent security audit excluded.

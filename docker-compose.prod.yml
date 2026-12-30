@@ -1,0 +1,11 @@
+services:
+  api:
+    environment:
+      NODE_ENV: production
+      ALLOW_LEGACY_KEYS: "0"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true

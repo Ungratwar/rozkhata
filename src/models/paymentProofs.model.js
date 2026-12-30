@@ -1,0 +1,27 @@
+const { str, date, amount, positive, choice, term } = require('./fields');
+module.exports = [
+  {
+    shop: str,
+    priorCount: amount,
+    months: term,
+    base: positive,
+    amount: positive,
+    discount: amount,
+    code: { bsonType: 'string' },
+    screenshot: str,
+    hash: str,
+    text: { bsonType: 'string' },
+    ocr: { bsonType: 'object' },
+    scanStatus: str,
+    matches: { bsonType: 'bool' },
+    upi: str,
+    ref: str,
+    date: str,
+    created: date,
+    updated: date,
+    status: choice('Pending', 'Activating', 'Activated', 'Rejected', 'Conflict'),
+    reason: { bsonType: 'string' },
+  },
+  [],
+  [{ shop: 1, created: -1 }, { created: -1 }],
+];

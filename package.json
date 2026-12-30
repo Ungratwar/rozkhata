@@ -1,0 +1,49 @@
+{
+  "name": "rozkhata",
+  "version": "6.0.0",
+  "description": "RozKhata SaaS development bundle",
+  "main": "src/index.js",
+  "scripts": {
+    "init": "node database/setup.js init",
+    "demo": "node database/setup.js demo",
+    "test": "npm run test:unit && npm run test:integration",
+    "start": "node src/index.js",
+    "dev": "nodemon --watch src src/index.js",
+    "test:saas": "node tests/integration/saas.test.js",
+    "export:collections": "node database/export.js",
+    "test:upi": "node tests/integration/upi.test.js",
+    "test:delivery": "node tests/integration/delivery.test.js",
+    "test:session": "node tests/integration/session.test.js",
+    "test:security": "node tests/integration/security.test.js",
+    "test:all": "npm test && npm run test:ledger",
+    "test:ledger": "node database/setup.js check",
+    "test:unit": "node --test tests/unit/**/*.test.js",
+    "test:integration": "node tests/integration/saas.test.js && node tests/integration/session.test.js && node tests/integration/delivery.test.js && node tests/integration/upi.test.js && node tests/integration/security.test.js && node tests/integration/docs.test.js",
+    "docs": "node src/docs/export.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "joi": "^18.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^6.22.0",
+    "nodemailer": "^11.1.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4"
+  },
+  "private": true,
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
+}

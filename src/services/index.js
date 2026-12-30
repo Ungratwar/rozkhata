@@ -1,0 +1,16 @@
+exports.authService = require('./auth.service');
+exports.billingService = require('./billing.service');
+exports.catalogueService = require('./catalogue.service');
+exports.deliveryService = require('./delivery.service');
+exports.directoryService = require('./directory.service');
+exports.emailService = require('./email.service');
+exports.ledgerService = require('./ledger.service');
+exports.ocrService = require('./ocr.service');
+exports.offersService = require('./offers.service');
+exports.paymentsService = require('./payments.service');
+exports.pricingService = require('./pricing.service');
+exports.userService = require('./user.service');
+exports.registrationService = require('./registration.service');
+exports.socketService = require('./socket.service');
+exports.tokenService = require('./token.service');
+exports.upiService = require('./upi.service');

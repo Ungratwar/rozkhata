@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3030"
+      LOCAL_PROXY: "0"
+    ports:
+      - "127.0.0.1:3030:3030"
+    init: true

@@ -1,0 +1,312 @@
+{
+  "info": {
+    "name": "RozKhata delivery API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:3030"
+    },
+    {
+      "key": "customerKey",
+      "value": ""
+    },
+    {
+      "key": "vendorKey",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "customer · plan",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"plan\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"sku\": \"product-id\",\n  \"qty\": 2,\n  \"address\": \"Flat 23\",\n  \"month\": \"2027-02\",\n  \"days\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "customer · extra",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"extra\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"sku\": \"product-id\",\n  \"qty\": 2,\n  \"address\": \"Flat 23\",\n  \"date\": \"2027-02-14\"\n}"
+        }
+      }
+    },
+    {
+      "name": "customer · remove",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"remove\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"id\": \"a9ac08cc-643d-49a1-86da-618f7ff62c69\"\n}"
+        }
+      }
+    },
+    {
+      "name": "customer · removeExtra",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"removeExtra\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"id\": \"a9ac08cc-643d-49a1-86da-618f7ff62c69\"\n}"
+        }
+      }
+    },
+    {
+      "name": "customer · away",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"away\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"start\": \"2027-02-17\",\n  \"end\": \"2027-02-19\"\n}"
+        }
+      }
+    },
+    {
+      "name": "customer · resume",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"resume\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"id\": \"a9ac08cc-643d-49a1-86da-618f7ff62c69\"\n}"
+        }
+      }
+    },
+    {
+      "name": "customer · order",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"order\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"items\": [\n    {\n      \"sku\": \"tea-id\",\n      \"qty\": 2\n    }\n  ],\n  \"total\": 3000,\n  \"address\": \"Flat 23\"\n}"
+        }
+      }
+    },
+    {
+      "name": "customer · cancel",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customerKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/requirements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"cancel\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"id\": \"a9ac08cc-643d-49a1-86da-618f7ff62c69\"\n}"
+        }
+      }
+    },
+    {
+      "name": "vendor · toggle",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{vendorKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/delivery",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"toggle\",\n  \"enabled\": true\n}"
+        }
+      }
+    },
+    {
+      "name": "vendor · read",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{vendorKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/delivery",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"read\",\n  \"account\": \"linked-account\",\n  \"revision\": 1\n}"
+        }
+      }
+    },
+    {
+      "name": "vendor · accept",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{vendorKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/delivery",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"accept\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"id\": \"a9ac08cc-643d-49a1-86da-618f7ff62c69\"\n}"
+        }
+      }
+    },
+    {
+      "name": "vendor · decline",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{vendorKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/delivery",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"decline\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"id\": \"a9ac08cc-643d-49a1-86da-618f7ff62c69\"\n}"
+        }
+      }
+    },
+    {
+      "name": "vendor · deliver",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{vendorKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/delivery",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"deliver\",\n  \"account\": \"linked-account\",\n  \"revision\": 1,\n  \"date\": \"2027-02-14\",\n  \"total\": 3000,\n  \"method\": \"credit\",\n  \"plan\": \"a9ac08cc-643d-49a1-86da-618f7ff62c69\"\n}"
+        }
+      }
+    },
+    {
+      "name": "vendor · inbox",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{vendorKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/v1/inbox?day=2027-02-14"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+exports.authValidation = require('./auth.validation');
+exports.catalogueValidation = require('./catalogue.validation');
+exports.customValidation = require('./custom.validation');
+exports.deliveryValidation = require('./delivery.validation');
+exports.directoryValidation = require('./directory.validation');
+exports.paymentsValidation = require('./payments.validation');
+exports.pricingValidation = require('./pricing.validation');
+exports.userValidation = require('./user.validation');
+exports.publicValidation = require('./public.validation');
+exports.registrationValidation = require('./registration.validation');

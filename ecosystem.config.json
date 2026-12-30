@@ -1,0 +1,18 @@
+{
+  "apps": [
+    {
+      "name": "rozkhata-api",
+      "script": "src/index.js",
+      "cwd": ".",
+      "instances": 1,
+      "exec_mode": "fork",
+      "autorestart": true,
+      "max_memory_restart": "768M",
+      "kill_timeout": 15000,
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}
+

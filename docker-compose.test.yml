@@ -1,0 +1,19 @@
+services:
+  test:
+    build: .
+    environment:
+      NODE_ENV: test
+      MONGODB_URI: mongodb://testdb:27017
+    depends_on:
+      testdb:
+        condition: service_healthy
+    command: ["sh","-c","npm run demo && npm run test:all"]
+  testdb:
+    image: mongo:7
+    tmpfs:
+      - /data/db
+    healthcheck:
+      test: ["CMD","mongosh","--quiet","--eval","db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
